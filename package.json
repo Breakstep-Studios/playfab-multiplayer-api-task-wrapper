@@ -1,0 +1,16 @@
+{
+    "name": "com.breakstepstudios.playfab-multiplayer-api-task-wrapper",
+    "version": "0.1.0",
+    "displayName": "PlayFab Multiplayer API Task Wrapper",
+    "description": "Wraps selected PlayFab multiplayer API methods to return tasks instead of callback functions.",
+    "unity": "2018.4",
+    "keywords": ["playfab", "multiplayer", "matchmaking", "task", "async"],
+    "dependencies": {
+        "com.breakstepstudios.playfab-client-api-task-wrapper": "1.0.0"
+    },
+    "author": {
+        "name": "Breakstep Studios",
+        "email": "support@breakstepstudios.com",
+        "url": "https://breakstepstudios.com"
+    }
+}

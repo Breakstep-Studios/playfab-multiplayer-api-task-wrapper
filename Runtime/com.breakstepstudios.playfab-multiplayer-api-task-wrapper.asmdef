@@ -1,0 +1,18 @@
+{
+    "name": "com.breakstepstudios.playfab-multiplayer-api-task-wrapper",
+    "references": [
+        "PlayFab",
+        "com.breakstepstudios.playfab-client-api-task-wrapper"
+    ],
+    "optionalUnityReferences": [],
+    "includePlatforms": [],
+    "excludePlatforms": [],
+    "allowUnsafeCode": false,
+    "overrideReferences": false,
+    "precompiledReferences": [],
+    "autoReferenced": true,
+    "defineConstraints": [
+        "!DISABLE_PLAYFABENTITY_API",
+        "!DISABLE_PLAYFAB_STATIC_API"
+    ]
+}
