@@ -4,10 +4,6 @@ Converts selected callbacks from the standalone PlayFab Unity SDK's
 `PlayFabMultiplayerAPI` into awaitable tasks. Follows the same pattern as
 [PlayFab Client API Task Wrapper](https://github.com/Breakstep-Studios/playfab-client-api-task-wrapper).
 
-This is only a callback-to-task adapter. It does not manage matchmaking states,
-polling, retries, authentication, or automatic ticket cleanup. It is not the native
-PlayFab Multiplayer client SDK or the Unified v2 SDK.
-
 ## Installation
 
 Install the standalone [PlayFab Unity SDK](https://github.com/PlayFab/UnitySDK)
@@ -24,10 +20,6 @@ Add both wrappers to your Unity project's `Packages/manifest.json` dependencies:
     }
 }
 ```
-
-Merge these entries into your existing dependencies; do not replace the entire
-manifest. The client wrapper supplies the shared `PlayFabCommonResponse<T>` type,
-so it must also be installed. No additional PlayFab SDK copy is bundled here.
 
 ## Included methods
 
@@ -79,5 +71,3 @@ public async Task<string> GetTicketStatusAsync(string queueName, string ticketId
 - Synchronous SDK exceptions propagate from the method unchanged.
 - There is no `CancellationToken` or implicit remote cancellation. To cancel a
   ticket, explicitly call `CancelMatchmakingTicketAsync`.
-
-The package has no NodeCanvas, UniTask, or game-specific dependencies.
